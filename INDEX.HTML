@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game - Easy Play</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🎲 LUDO GAME 🎲</h1>
+            <div class="instructions">Click "Roll Dice" → Pieces move automatically! First to reach home wins!</div>
+        </div>
+
+        <div class="game-info">
+            <div class="info-box">
+                <div class="current-player">🎮 Current Player</div>
+                <div class="dice-value" id="currentPlayer">Red</div>
+            </div>
+            <div class="info-box">
+                <div class="current-player">🎲 Dice Roll</div>
+                <div class="dice-value" id="diceValue">-</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="roll-btn" id="rollBtn" onclick="rollDice()">🎲 ROLL DICE</button>
+            <button class="reset-btn" onclick="resetGame()">🔄 New Game</button>
+        </div>
+
+        <div class="main-content">
+            <div class="board-wrapper">
+                <div class="track-display" id="trackDisplay"></div>
+            </div>
+
+            <div class="sidebar">
+                <div class="status-box" id="statusMessage">Game Started! Red's turn.</div>
+                <div id="playersContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
